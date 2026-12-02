@@ -1,14 +1,14 @@
-# README.md
+## README.md
 //Explorando dentro do Virtual Box, utilizando o linux Kali e o Metasploit 2. Os ataques de REDES e suas vunerabilidades
 
 
-|DOWNLOAD 
+## DOWNLOAD 
 
  Abaixei o Virtual Box e consecutivamente, o Kali linux e o Metasploit 
 
 Obs: mudei a configuração de REDE de ambos para (host,only).
 
-##DE COMEÇO
+## DE COMEÇO
 
 Dentro do Metasploiot, me loguei com o login padrão. Sendo ele "msfadmin" o "user" quanto para a "senha".
 
@@ -30,7 +30,7 @@ ftp 192.168.56.101.
 
  Para ver se o funcionamento está correto mas não tinha a senha , muito menos o login.
 
-|CRIAÇÃO DOS USUÁRIOS + WORDLIST
+## CRIAÇÃO DOS USUÁRIOS + WORDLIST
 
 echo -e "user\nmsfadmin\nadmin\nroot" > users.txt
 
@@ -40,7 +40,7 @@ echo -e "user\nmsfadmin\nadmin\nroot" > users.txt
 
 Criando três documentos de texto, onde terá os usuários e o outro as senhas.
 
-| UTILIZANDO,A MEDUSA
+## UTILIZANDO,A MEDUSA
 
 medusa -h 192.168.56.101 -U users.txt -P pass.txt -M ftp-t 6 
 
@@ -51,13 +51,13 @@ login: msfadmin
 senha: msfadmin 
 que corresponde a senha e o login do METAPLOIT 
 
-| EXPLORANDO O DVWA
+## EXPLORANDO O DVWA
 
 De primera não temos a senha nem o login. E precisamos descubrir,como funciona o ataque de rede . 
 
 Com o  F12 indo de NETWORK e seguindo para o REQUEST dentro do próprio navegador .Temos acesso ao processo de segurança do site.
 
-| DWA + MEDUSA 
+## DWA + MEDUSA 
 
 DENTRO DO TERMINAL 
 -m PAGE: '/dvwa/login.php'\
@@ -69,7 +69,7 @@ Fazendo o mesmo tipo de ataque de rede, focado agora no DVWA. O que me deu acess
 Login: admin
 Senha: password
 
-##SIMULANDO UM CENÁRIO CORPORATIVO
+## SIMULANDO UM CENÁRIO CORPORATIVO
 
 enum4linux -a 192.168.56.101 | tee enum4_output.txt
 
@@ -77,7 +77,7 @@ Mas o meu tinha dado erro e não tinha compreendido.Até que percebi que meu MET
 
 less enum4_output.txt
 
-##CRIAÇÃO DE USUÁRIOS PT.2
+## CRIAÇÃO DE USUÁRIOS PT.2
 
 echo -e "users\nmsfadmin\nservice" >smb_users.txt
 
