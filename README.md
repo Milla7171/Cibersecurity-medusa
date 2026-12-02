@@ -8,7 +8,7 @@
 
 Obs: mudei a configuração de REDE de ambos para (host,only).
 
-|DE COMEÇO
+##DE COMEÇO
 
 Dentro do Metasploiot, me loguei com o login padrão. Sendo ele "msfadmin" o "user" quanto para a "senha".
 
@@ -69,7 +69,7 @@ Fazendo o mesmo tipo de ataque de rede, focado agora no DVWA. O que me deu acess
 Login: admin
 Senha: password
 
-|SIMULANDO UM CENÁRIO CORPORATIVO
+##SIMULANDO UM CENÁRIO CORPORATIVO
 
 enum4linux -a 192.168.56.101 | tee enum4_output.txt
 
@@ -77,7 +77,7 @@ Mas o meu tinha dado erro e não tinha compreendido.Até que percebi que meu MET
 
 less enum4_output.txt
 
-|CRIAÇÃO DE USUÁRIOS PT.2
+##CRIAÇÃO DE USUÁRIOS PT.2
 
 echo -e "users\nmsfadmin\nservice" >smb_users.txt
 
@@ -90,7 +90,7 @@ Fazendo o mesmo tipo de ataque de rede, focado no Cenário Corporativo . O que m
 login: msfadmin
 password : msfadmin
 
-| CONFIRMANDO O ATAQUE 
+## CONFIRMANDO O ATAQUE 
 
 smbclient -L //192.168.56.101 -U msfadmin
 
